@@ -17,3 +17,5 @@ The total price is $18,94 excl. shipping
 <img width="1381" height="935" alt="image" src="https://github.com/user-attachments/assets/790c4754-08a2-4423-80e5-fb661561d76c" />
 <img width="1381" height="935" alt="image" src="https://github.com/user-attachments/assets/8df22519-d530-4528-84e7-2d96bbbcdbad" />
 
+This project was made in KiCad
+I made this project for day 3 of https://advent.hackclub.com/
